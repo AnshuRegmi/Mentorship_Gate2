@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg-cream: #f6f2de;
+  --ink: #0e3c2d;
+  --mint: #48d7a8;
+  --teal: #1a8768;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(circle at 20% 20%, #ffffffa6 0%, transparent 40%),
+    radial-gradient(circle at 80% 10%, #b4f5de55 0%, transparent 34%),
+    linear-gradient(130deg, #f4f0da 0%, #e8f3eb 52%, #edf8f2 100%);
+  color: var(--ink);
+}
